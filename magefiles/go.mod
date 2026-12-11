@@ -1,6 +1,6 @@
 module magefile
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/l50/goutils/v2 v2.2.8
